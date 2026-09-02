@@ -44,6 +44,8 @@ Escuela Colombiana de Ingeniería Julio Garavito
 
 ## ⚙️ Tecnologías
 
+![Haskell](https://img.shields.io/badge/Haskell-5D4F85?style=flat-square&logo=haskell&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
 * Lenguaje(s): `Haskell`, `Python`
 * Herramientas: `GHCi`, `Python 3.x`
 * Dependencias: `math` (Python)
