@@ -9,7 +9,7 @@ Implementacion de un algoritmo de **programación dinámica** para determinar la
 ## 👥 Autores
 
 RAÚL ALFREDO CHAPARRO AGUILAR  
-* [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC) → [juan.guayazan-c@mail.escuelaing.edu.co](mailto:juan.guayazan-c@mail.escuelaing.edu.co)  
+* [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)  
 
 Teoría de la Programación (TPRO-1)  
 Decanatura Ingeniería de Sistemas (ISIS) → Centro de Estudios de Ingeniería de Software  
