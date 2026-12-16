@@ -11,8 +11,8 @@ Implementacion de un algoritmo de **programación dinámica** para determinar la
 RAÚL ALFREDO CHAPARRO AGUILAR  
 * [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC) → [juan.guayazan-c@mail.escuelaing.edu.co](mailto:juan.guayazan-c@mail.escuelaing.edu.co)  
 
-Teoría de la Programación (ISIS TPRO-1)  
-Decanatura Ingeniería de Sistemas → Centro de Estudios de Ingeniería de Software  
+Teoría de la Programación (TPRO-1)  
+Decanatura Ingeniería de Sistemas (ISIS) → Centro de Estudios de Ingeniería de Software  
 Ingeniería de Sistemas e Ingeniería Estadística  
 Escuela Colombiana de Ingeniería Julio Garavito  
 2024-2  
