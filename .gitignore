@@ -1,0 +1,8 @@
+# Compilación de GHC
+*.hi
+*.o
+*.exe
+
+# Python
+__pycache__/
+*.pyc
