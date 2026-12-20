@@ -6,7 +6,7 @@ Programación dinámica en Haskell y Python que elige en qué servidores copiar 
 
 ## El problema
 
-El ejercicio 12 de programación dinámica, que cada estudiante de Teoría de la Programación expuso en clase, pide replicar un archivo en una fila de `n` servidores. Poner una copia en el servidor `i` cuesta `c[i]`; un servidor sin copia busca hacia adelante hasta encontrar una, y paga la distancia recorrida. El último servidor siempre tiene copia. Se busca un algoritmo de tiempo polinomial que minimice la suma de los costos de colocación y de acceso.
+El ejercicio 12 de programación dinámica, que cada estudiante de Teoría de la Programación expuso en clase, pide replicar un archivo en una fila de `n` servidores. Poner una copia en el servidor `i` cuesta `c[i]`; un servidor sin copia busca hacia adelante hasta encontrar una, y paga la distancia recorrida. El último servidor siempre tiene copia. Se busca un algoritmo de tiempo polinomial que minimice la suma de los costos de colocación y de acceso. La presentación de la exposición está en [docs/presentacion_ejercicio_12.pdf](docs/presentacion_ejercicio_12.pdf).
 
 ## La propuesta
 
@@ -24,6 +24,8 @@ Las copias parten la fila en tramos: cada tramo termina en un servidor con copia
 
 ```
 📦 Minimizacion-costos-replicacion-TPRO
+ ┣ 📂 docs/
+ ┃ ┗ 📕 presentacion_ejercicio_12.pdf   # Presentación de la exposición
  ┣ 📜 12.hs          # Solución en Haskell
  ┣ 📜 12.py          # Solución en Python
  ┣ ⚙️ .gitignore     # Archivos que git ignora
@@ -31,7 +33,7 @@ Las copias parten la fila en tramos: cada tramo termina en un servidor con copia
  ┗ 📄 README.md      # Este archivo
 ```
 
-El historial muestra la solución entregada y, aparte, la corrección del 2026-12-19, que mueve la copia de cada tramo a su último servidor.
+El historial muestra la presentación de la exposición, la solución entregada y, aparte, la corrección del 2026-12-19, que mueve la copia de cada tramo a su último servidor.
 
 ## Requisitos
 
